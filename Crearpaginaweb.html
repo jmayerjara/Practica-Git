@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <H1>Mas Vending SPA</H1>
+        <ul>
+            <li>Snack Dulce</li>
+            <li>Snack Salados</li>
+            <li>Snack Saludable</li>
+            <li>Bebestibles</li>
+        </ul>
+
+            <a href="https://asiavending.cl/shop/maquina-expendedora-vending-tcn-720-6g/">Maquina que usamos</a><br>
+            <img src="Expendedora.png" alt="Nuestra maquina">
+        <h2>Productos</h2><br>
+        <table>
+            <thead>
+                <tr>
+                    <th>Dulces</th>
+                    <th>Salados</th>
+                    <th>Saludables</th>
+                    <th>Bebestible</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Kuki</td>
+                    <td>Lays</td>
+                    <td>Protein wild</td>
+                    <td>Redbull</td>
+                </tr>
+                <tr>
+                    <td>Tuyo</td>
+                    <td>Doritos</td>
+                    <td>Galleton Quaker</td>
+                    <td>Monster</td>
+                </tr>
+                <tr>
+                    <td>Super 8</td>
+                    <td>Chezel</td>
+                    <td>cerealbar</td>
+                    <td>Jumex</td>
+                </tr>
+            </tbody>     
+        </table>
+        <h2>Contactenos</h2>
+        <br>
+        <form action="procesar datos" method="post">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre"><br>
+            <br>
+            <label for="email">Correo electronico:</label>
+            <input type="text" id="email" name="email placeholder=Ingrese su correo electronico" required><br>
+            <br>
+            <input type="checkbox" id="agradecimiento" name="agradecimiento" value="agradecimiento">
+            <label for="agradecimiento">agradecimiento</label><br>
+
+            <input type="checkbox" id="reclamo" name="reclamo" value="reclamo">
+            <label for="reclamo">reclamo</label><br>
+            <br>
+            <label for=comentario>Comentarios:</label><br>
+            <textarea name="comentario" id="comentario" rows="5" placeholder="Deje su comentario" required></textarea><br>
+            <button type="submit">Enviar</button>
+        </form>
+</body>
+</html>
